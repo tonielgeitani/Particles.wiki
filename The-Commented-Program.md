@@ -1,7 +1,7 @@
 # The Commented Program
 ## Include file
 These header files have been used and explained in previous examples.
-<pre><code>
+
 #include <deal.II/grid/tria.h>
 #include <deal.II/grid/tria_accessor.h>
 #include <deal.II/grid/tria_iterator.h>
@@ -28,24 +28,24 @@ These header files have been used and explained in previous examples.
 #include <deal.II/lac/trilinos_precondition.h>
 
 #include <fstream>
-</code></pre>
+
 
 These header files are needed for generating the particles, looping over them, moving them, and outputting the results.
-<pre><code>
+
 #include <deal.II/particles/generators.h>
 #include <deal.II/particles/particle_handler.h>
 #include <deal.II/particles/data_out.h>
-</code></pre>
+
 
 Class template std::tuple is a fixed-size collection of heterogeneous values.
-<pre><code>
+
 #include <tuple>
-</code></pre>
+
 
 This step is the same as all the other programs
-<pre><code>
+
 using namespace dealii;
-</code></pre>
+
 First, we have to declare the main class.
 
 

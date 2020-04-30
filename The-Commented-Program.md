@@ -178,6 +178,16 @@ The simulation domain grid is outputted in using the write_mesh_per_processor_as
   grid_out.write_mesh_per_processor_as_vtu(background_triangulation,grid_file_name);
 }
 ```
+### moving_particles::parallel_weight
+Create the parallel_weight class.
+```c++
+template <int dim> void moving_particles<dim>::parallel_weight()
+{
+  for (const auto &cell : background_triangulation.active_cell_iterators())
+    {
+    }
+}
+```
 The particles are moved at each time step based on a given velocity field. This is done through the following steps presented in the euler class of the template moving_particles.
 ### moving_particles::euler
 ```c++
@@ -212,16 +222,6 @@ After the new position of the particles is obtained, the old position of the par
       particle_location[1] = y;
 
       particle->set_location(particle_location);
-    }
-}
-```
-### moving_particles::parallel_weight
-Create the parallel_weight class.
-```c++
-template <int dim> void moving_particles<dim>::parallel_weight()
-{
-  for (const auto &cell : background_triangulation.active_cell_iterators())
-    {
     }
 }
 ```

@@ -10,7 +10,6 @@ These header files have been used and explained in previous examples.
 #include <deal.II/grid/grid_tools.h>
 #include <deal.II/grid/grid_out.h>
 
-#include <deal.II/base/bounding_box.h>
 #include <deal.II/base/conditional_ostream.h>
 #include <deal.II/base/mpi.h>
 
@@ -32,6 +31,7 @@ These header files have been used and explained in previous examples.
 
 These header files are needed for generating the particles, looping over them, moving them, and outputting the results.
 ```c++
+#include <deal.II/base/bounding_box.h>
 #include <deal.II/particles/generators.h>
 #include <deal.II/particles/particle_handler.h>
 #include <deal.II/particles/data_out.h>
